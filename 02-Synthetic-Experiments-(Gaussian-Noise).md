@@ -13,4 +13,4 @@ This table shows **`Matching Accuracy`** (between 0 and 1) for **`in-situ`** nuc
 |**12**|   	|   	|   	|   	|   	|   	|   	|
 |**13**|   	|   	|   	|   	|   	|   	|   	|
 |**14**|   	|   	|   	|   	|   	|   	|   	|
-|**16**|   	|   	|   	|   	|   	|   	|   	|
+|**16**|   1.0	|   	|   	|   	|   	|   	|   	|
