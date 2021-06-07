@@ -1,6 +1,6 @@
 This table shows **`Matching Accuracy`** (between 0 and 1) and **`Mean Registration Error`** (>0 px) for **`in-situ`** nuclei detections and nuclei detections from corresponding live embryos. 
 
-|   	| Matching Accuracy | Mean Registration Error |
+|   	| Matching Accuracy [] | Mean Registration Error [px]|
 |---	|---	|---	|
 |**02**|   	|   	
 |**04**|   	|   	
