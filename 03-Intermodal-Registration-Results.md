@@ -15,5 +15,7 @@ This table shows **`Matching Accuracy`** (between 0 and 1) and **`Mean Registrat
 |**14**| 0.0 |148.38  	
 |**16**|0.417|53.210  
 ---------------------
-**Matching Accuracy **  0.347 +- 0.151
-**Mean registration Error** 47.12 +- 31.99
+
+**Matching Accuracy**  0.347 ± 0.151
+
+**Mean Registration Error** 47.12 ± 31.99
