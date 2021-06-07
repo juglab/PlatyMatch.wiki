@@ -3,7 +3,7 @@ This table shows **`Matching Accuracy`** (between 0 and 1) and **`Mean Registrat
 |   	| Matching Accuracy [-] | Mean Registration Error [px]|
 |---	|---	|---	|
 |**02**|   0.25 | 30.061    	
-|**04**|   	|   	
+|**04**|   0.33 | 36.033 	
 |**05**|   	|   	
 |**06**|   	|   	
 |**07**|   	|   	
