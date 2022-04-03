@@ -6,7 +6,7 @@ The difference from before is this uses
 -- Using the Ids instead of the Euclidean position of the landmarks
 
 |   	| Moving Macromere Id [-] | Fixed Macromere [-] | Matching Accuracy [-] | Mean Registration Error [px]|
-|---	|:---:	|:---:	|
+|---	|:---:	|:---:	|:---:| :---:	
 |**02 - it 1**|885|| 0.4167| 41.3979    	
 |**02 - it 2**|885||0.25| 40.9144
 |**02 - it 3**|885||0.25| 41.7932
@@ -16,7 +16,7 @@ The difference from before is this uses
 |**05 - it 1**|885| 353| 0.5000 | 35.2073  	
 |**05 - it 2**|885| 353| 0.3333 | 36.7314
 |**05 - it 3**|885| 353| 0.3333 | 38.0429
-|**06 - it 1**|885| 
+|**06 - it 1**|885| |
 |**06 - it 2**|885| 
 |**06 - it 3**|885| 
 ---------------------
